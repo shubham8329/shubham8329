@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Shubham Bugale 👋
 
-<!--
-**shubham8329/shubham8329** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Java Backend Developer | AI Integration | Bengaluru
 
-Here are some ideas to get you started:
+### About Me
+- 🔭 Currently building AI-powered Spring Boot applications
+- 🌱 Learning AWS Cloud (CLF-C02) & Gen AI
+- 💬 Ask me about Java, Spring Boot, REST APIs, Microservices
+- 📫 Reach me: shubhambugale1997@gmail.com
+- ⚡ Fun fact: Built an AI Chatbot using Google Gemini AI!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-00000F?style=flat&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=flat&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
+
+### 🔥 Projects
+| Project | Tech | Link |
+|---|---|---|
+| AI Chatbot REST API | Spring Boot + Gemini AI + MySQL |
