@@ -1,22 +1,71 @@
 # Hi, I'm Shubham Bugale 👋
 
-## 🚀 Java Backend Developer | AI Integration | Bengaluru
+### Java Backend Developer | Spring Boot | Microservices | AI Integration
 
-### About Me
-- 🔭 Currently building AI-powered Spring Boot applications
-- 🌱 Learning AWS Cloud (CLF-C02) & Gen AI
-- 💬 Ask me about Java, Spring Boot, REST APIs, Microservices
-- 📫 Reach me: shubhambugale1997@gmail.com
-- ⚡ Fun fact: Built an AI Chatbot using Google Gemini AI!
+📍 Bengaluru, India
+
+I'm a Java Backend Developer passionate about building scalable backend applications, REST APIs, and AI-powered solutions.
+
+I enjoy solving backend problems, integrating modern AI technologies, and continuously improving my software development skills.
+
+- 🔭 Building backend applications using Java and Spring Boot.
+- 🌱 Learning AWS Cloud (CLF-C02) and Generative AI.
+- 💡 Exploring AI integration with Java applications.
+- 💬 Ask me about Java, Spring Boot, REST APIs, SQL, and Microservices.
+- 📫 Reach me: **shubhambugale1997@gmail.com**
+- ⚡ Fun fact: Built an AI chatbot integrated with Google Gemini AI!
+
+---
 
 ### 🛠️ Tech Stack
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=flat&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=flat&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
 
-### 🔥 Projects
-| Project | Tech | Link |
-|---|---|---|
-| AI Chatbot REST API | Spring Boot + Gemini AI + MySQL |
+**Backend Development**
+- Java, Core Java, OOP, Multithreading
+- Spring Boot, Spring Data JPA, Hibernate
+- REST APIs, Microservices, Spring Security, JWT
+
+**Database**
+- MySQL, PostgreSQL
+
+**Tools & Technologies**
+- Git, GitHub, Maven, Gradle
+- Docker, Postman, Swagger
+- AWS (Learning: EC2, S3, Cloud Fundamentals)
+
+**AI Integration**
+- Google Gemini API
+- Generative AI Integration
+
+---
+
+### 🚀 Featured Projects
+
+**1. AI Chatbot REST API**
+- Developed an AI-powered chatbot using Spring Boot and Google Gemini AI.
+- Integrated REST APIs for AI-powered conversations.
+- Used MySQL for data persistence.
+
+**2. Family Locator – Android Application**
+- Developed a native Android application using Java and XML.
+- Integrated Firebase services for application functionality.
+- Exploring AWS backend integration using Java 17, Lambda, API Gateway, and DynamoDB.
+
+🔗 [Explore My Repositories](https://github.com/shubham8329?tab=repositories)
+
+---
+
+### 📊 GitHub Profile
+
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shubham8329&show_icons=true&theme=github_dark)](https://github.com/shubham8329)
+
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shubham8329&layout=compact&theme=github_dark)](https://github.com/shubham8329)
+
+---
+
+### 🤝 Connect With Me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/shubham-tukaram-bugale-a10771217/)
+- 💻 [GitHub](https://github.com/shubham8329)
+- 📧 shubhambugale1997@gmail.com
+
+**Open to opportunities in Java Backend Development, Spring Boot, Application Support, and AI Integration.**
