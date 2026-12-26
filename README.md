@@ -1,71 +1,48 @@
-# Hi, I'm Shubham Bugale 👋
+Hi, I'm Shubham Bugale 👋
 
-### Java Backend Developer | Spring Boot | Microservices | AI Integration
+
+Java Backend Developer | 2+ Yrs Experience | Spring Boot • Microservices • REST APIs • AI Integration
 
 📍 Bengaluru, India
+I'm a Java Backend Developer with 2+ years of experience designing and building scalable backend applications, secure REST APIs, and AI-powered solutions using Java 17, Spring Boot, and MySQL.
+• 🔭 Currently building enterprise backend modules and RESTful APIs with Java 17 & Spring Boot.
+• 🌱 Expanding expertise in AWS Cloud (EC2, S3, RDS, CLF-C02) and Generative AI workflows.
+• 💡 Exploring Google Gemini AI integration within Java backend systems.
+• 💬 Ask me about Core Java, Spring Boot, Microservices, Spring Security (JWT/RBAC), Hibernate/JPA, and MySQL.
+• 📫 Reach me: shubhambugale1997@gmail.com
 
-I'm a Java Backend Developer passionate about building scalable backend applications, REST APIs, and AI-powered solutions.
+🛠️ Tech Stack
 
-I enjoy solving backend problems, integrating modern AI technologies, and continuously improving my software development skills.
+Backend Development
+• Java 17, Core Java, OOP, Collections, Streams, Multithreading
+• Spring Boot, Spring Data JPA, Hibernate, Spring Security, JWT, RBAC
+• RESTful APIs, Microservices Architecture, Exception Handling
+Databases
+• MySQL, PostgreSQL
+Cloud, DevOps & Tools
+• AWS (EC2, S3, RDS, Cloud Fundamentals)
+• Docker, Git, GitHub, Maven, Gradle
+• Postman, Swagger UI, Spring Boot Actuator, IntelliJ IDEA
+AI Integration
+• Google Gemini API, Generative AI Integration, Prompt Engineering
 
-- 🔭 Building backend applications using Java and Spring Boot.
-- 🌱 Learning AWS Cloud (CLF-C02) and Generative AI.
-- 💡 Exploring AI integration with Java applications.
-- 💬 Ask me about Java, Spring Boot, REST APIs, SQL, and Microservices.
-- 📫 Reach me: **shubhambugale1997@gmail.com**
-- ⚡ Fun fact: Built an AI chatbot integrated with Google Gemini AI!
+🚀 Featured Projects
 
----
+1. AI Chatbot REST API (ai-chatbot-springboot)
+• Built a Spring Boot REST API integrating Google Gemini Flash AI for context-aware conversational responses.
+• Implemented per-user chat history persistence with MySQL & Spring Data JPA, documented endpoints with Swagger UI, and added health monitoring via Actuator.
+2. Microservices & Product API (Microservices | product-api)
+• Designed modular backend services using Java, Spring Boot, Hibernate, and MySQL with structured CRUD operations, validation, and centralized exception handling.
+3. Family Locator – AI-Assisted Android Safety App (family-locator-android)
+• Developed a native Android application using Java, XML, Android Location Services, and Firebase for real-time background location tracking.
+🔗 Explore All My Repositories
 
-### 🛠️ Tech Stack
+📊 GitHub Stats
 
-**Backend Development**
-- Java, Core Java, OOP, Multithreading
-- Spring Boot, Spring Data JPA, Hibernate
-- REST APIs, Microservices, Spring Security, JWT
 
-**Database**
-- MySQL, PostgreSQL
+🤝 Connect With Me
 
-**Tools & Technologies**
-- Git, GitHub, Maven, Gradle
-- Docker, Postman, Swagger
-- AWS (Learning: EC2, S3, Cloud Fundamentals)
-
-**AI Integration**
-- Google Gemini API
-- Generative AI Integration
-
----
-
-### 🚀 Featured Projects
-
-**1. AI Chatbot REST API**
-- Developed an AI-powered chatbot using Spring Boot and Google Gemini AI.
-- Integrated REST APIs for AI-powered conversations.
-- Used MySQL for data persistence.
-
-**2. Family Locator – Android Application**
-- Developed a native Android application using Java and XML.
-- Integrated Firebase services for application functionality.
-- Exploring AWS backend integration using Java 17, Lambda, API Gateway, and DynamoDB.
-
-🔗 [Explore My Repositories](https://github.com/shubham8329?tab=repositories)
-
----
-
-### 📊 GitHub Profile
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shubham8329&show_icons=true&theme=github_dark)](https://github.com/shubham8329)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shubham8329&layout=compact&theme=github_dark)](https://github.com/shubham8329)
-
----
-
-### 🤝 Connect With Me
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/shubham-tukaram-bugale-a10771217/)
-- 💻 [GitHub](https://github.com/shubham8329)
-- 📧 shubhambugale1997@gmail.com
-
-**Open to opportunities in Java Backend Development, Spring Boot, Application Support, and AI Integration.**
+• 💼 LinkedIn
+• 💻 GitHub
+• 📧 shubhambugale1997@gmail.com
+Open to opportunities in Java Backend Development, Spring Boot, and Cloud/AI-enabled Backend Engineering.
